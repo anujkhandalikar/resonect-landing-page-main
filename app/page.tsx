@@ -71,7 +71,7 @@ function Hero() {
       </div>
 
       {/* Data/Context Side (40%) */}
-      <div className="lg:col-span-4 bg-secondary/30 p-12 flex flex-col justify-between">
+      <div className="lg:col-span-4 bg-secondary/30 p-12 flex flex-col justify-center">
         <div className="space-y-8">
           <div>
             <h3 className="text-sm font-mono font-bold uppercase tracking-widest mb-4 border-b border-border pb-2">
@@ -96,7 +96,7 @@ function Hero() {
           </div>
         </div>
 
-        <div className="mt-12 lg:mt-0">
+        <div className="mt-12">
           <div className="grid grid-cols-2 gap-4">
             <div className="p-4 border border-border bg-background">
               <span className="block text-2xl font-bold">0%</span>
@@ -278,7 +278,7 @@ function Methodology() {
       id="methodology"
       className="min-h-screen bg-background text-foreground flex flex-col md:flex-row border-b border-border"
     >
-      <div className="md:w-1/2 p-12 md:p-24 border-b md:border-b-0 md:border-r border-border sticky top-0 h-fit">
+      <div className="md:w-1/2 p-12 md:p-24 border-b md:border-b-0 md:border-r border-border sticky top-0 h-fit bg-background z-10">
         <span className="block text-xs font-mono font-bold uppercase tracking-widest mb-4">
           Process
         </span>
@@ -380,9 +380,10 @@ function TeamAndProjects() {
               href="https://www.notion.so/anujkhandalikar1/Resonect-Team-Past-Projects-2f7a9b696663803f8e85eec65cff61e5?source=copy_link"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block mt-8 px-8 py-4 bg-white border border-black text-black font-bold text-sm uppercase tracking-wider hover:bg-black hover:text-white transition-colors duration-300"
+              className="inline-flex items-center gap-2 mt-8 px-8 py-4 bg-black border border-black text-white font-bold text-sm uppercase tracking-wider hover:bg-white hover:text-black transition-colors duration-300 group"
             >
               View Past Projects
+              <ArrowRight className="w-0 -ml-2 opacity-0 -translate-x-2 group-hover:w-4 group-hover:ml-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
             </a>
           </div>
         </div>
