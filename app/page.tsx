@@ -14,16 +14,10 @@ function Navbar() {
         >
           RESONECT AI
         </Link>
-        <div className="hidden md:flex items-center gap-8">
-          <div className="text-xs font-mono uppercase tracking-widest text-muted-foreground border-r border-border pr-8 h-full flex items-center">
+        <div className="flex items-center gap-4 md:gap-8">
+          <div className="hidden md:flex text-xs font-mono uppercase tracking-widest text-muted-foreground border-r border-border pr-8 h-full items-center">
             Est. 2026
           </div>
-          <Link
-            href="#methodology"
-            className="text-sm font-bold text-primary hover:underline underline-offset-4 uppercase tracking-wider"
-          >
-            Methodology
-          </Link>
           <Button asChild variant="default" size="sm" className="h-10 group">
             <a
               href="https://cal.com/seenuk/resonect"
@@ -333,7 +327,8 @@ function TeamAndProjects() {
                 Software engineer with a pedigree from JP Morgan & Chase and
                 Goldman Sachs. Specializes in building mission-critical,
                 high-scale systems where precision and reliability are
-                non-negotiable.
+                non-negotiable.{" "}
+                <span className="underline underline-offset-2"> Know More</span>
               </p>
             </a>
 
@@ -352,7 +347,8 @@ function TeamAndProjects() {
                 for millions of users. Expertise ranges from advertiser
                 experiences and supply chain logistics to driving massive growth
                 loops. Excels at turning complex problems into seamless user
-                journeys.
+                journeys.{" "}
+                <span className="underline underline-offset-2">Know More</span>
               </p>
             </a>
           </div>
@@ -366,8 +362,7 @@ function TeamAndProjects() {
           <div className="space-y-6">
             <p className="text-lg font-medium leading-relaxed text-primary">
               We are a team of long-time friends and collaborators who began our
-              journey at the IIT Madras and led to incubating our startup. Our
-              partnership is fueled by a shared obsession with solving problems
+              journey at IIT Madras. Our partnership is fueled by a shared obsession with solving problems
               through rapid, high-impact iteration.
             </p>
             <p className="text-lg font-medium leading-relaxed text-primary">
@@ -398,14 +393,22 @@ function Footer() {
       className="bg-black text-white min-h-[50vh] flex flex-col justify-between p-12 md:p-24"
     >
       <div>
-        <h2 className="text-5xl md:text-8xl font-bold tracking-tighter leading-[0.9] mb-12">
-          INITIATE <br /> INTERVENTION.
-        </h2>
         <a
-          href="mailto:hello@resonect.ai"
-          className="inline-block text-2xl font-mono underline decoration-2 underline-offset-8 hover:decoration-4 transition-all"
+          href="https://cal.com/seenuk/resonect"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group block mb-12"
         >
-          hello@resonect.ai
+          <h2 className="text-5xl md:text-8xl font-bold tracking-tighter leading-[0.9] hover:underline underline-offset-4 transition-all cursor-pointer inline-block">
+            INITIATE <br /> INTERVENTION.
+            <ArrowRight className="inline-block w-0 -ml-2 opacity-0 group-hover:w-8 group-hover:md:w-12 group-hover:ml-4 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 align-middle" />
+          </h2>
+        </a>
+        <a
+          href="mailto:hello@resonect.agency"
+          className="inline-block text-2xl font-mono underline decoration-2 underline-offset-8 hover:decoration-4 transition-all mb-8"
+        >
+          hello@resonect.agency
         </a>
       </div>
 
